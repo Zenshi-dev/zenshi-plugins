@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Zenshi Plugin Marketplace Index",
+  "type": "object",
+  "required": ["schemaVersion", "updatedAt", "plugins"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "name": { "type": "string" },
+    "updatedAt": { "type": "string" },
+    "repository": { "type": "string", "pattern": "^https://" },
+    "plugins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "version", "description", "category", "author"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{2,}$" },
+          "name": { "type": "string", "minLength": 1 },
+          "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+(-[0-9A-Za-z.-]+)?$" },
+          "description": { "type": "string", "minLength": 1 },
+          "descriptionZh": { "type": "string" },
+          "category": { "enum": ["plugin", "skill", "agent", "mcp"] },
+          "shelf": {
+            "enum": [
+              "featured",
+              "developer-tools",
+              "cloud-deploy",
+              "research-browser",
+              "productivity"
+            ]
+          },
+          "author": { "type": "string", "minLength": 1 },
+          "repository": { "type": "string", "pattern": "^https://" },
+          "homepage": { "type": "string", "pattern": "^https://" },
+          "hasAuxPanel": { "type": "boolean" },
+          "verifiedSignature": { "type": "boolean" },
+          "capabilities": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "installSpec": {
+            "type": "object",
+            "required": ["sourceKind", "spec"],
+            "properties": {
+              "sourceKind": { "enum": ["github", "npm"] },
+              "spec": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    }
+  }
+}
