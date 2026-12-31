@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Zenshi Community Plugin Registry",
   "updatedAt": "2026-12-31T03:05:00Z",
-  "repository": "https://github.com/koko2376/zenshi-plugins",
+  "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
   "plugins": [
     {
       "id": "zenshi.registry.github-workflow",
@@ -14,8 +14,8 @@
       "shelf": "featured",
       "hasAuxPanel": true,
       "author": "Zenshi Official",
-      "repository": "https://github.com/koko2376/zenshi-plugins",
-      "homepage": "https://github.com/koko2376/zenshi-plugins#featured",
+      "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
+      "homepage": "https://github.com/Zenshi-dev/zenshi-plugins#featured",
       "verifiedSignature": true,
       "capabilities": ["github.pulls", "github.actions", "mcp.http"]
     },
@@ -29,8 +29,8 @@
       "shelf": "featured",
       "hasAuxPanel": true,
       "author": "Zenshi Official",
-      "repository": "https://github.com/koko2376/zenshi-plugins",
-      "homepage": "https://github.com/koko2376/zenshi-plugins#featured",
+      "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
+      "homepage": "https://github.com/Zenshi-dev/zenshi-plugins#featured",
       "verifiedSignature": true,
       "capabilities": ["cdp.dom", "cdp.network", "cdp.performance"]
     },
@@ -44,7 +44,7 @@
       "shelf": "developer-tools",
       "hasAuxPanel": true,
       "author": "Partners",
-      "repository": "https://github.com/koko2376/zenshi-plugins",
+      "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
       "verifiedSignature": true,
       "capabilities": ["docs.search", "mcp.http"]
     },
@@ -58,7 +58,7 @@
       "shelf": "developer-tools",
       "hasAuxPanel": true,
       "author": "Zenshi",
-      "repository": "https://github.com/koko2376/zenshi-plugins",
+      "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
       "verifiedSignature": true,
       "capabilities": ["sql.schema", "sql.explain"]
     },
@@ -71,7 +71,7 @@
       "category": "plugin",
       "shelf": "cloud-deploy",
       "author": "Partners",
-      "repository": "https://github.com/koko2376/zenshi-plugins",
+      "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
       "verifiedSignature": true,
       "capabilities": ["db.migrations", "edge.functions"]
     },
@@ -84,7 +84,7 @@
       "category": "plugin",
       "shelf": "cloud-deploy",
       "author": "Partners",
-      "repository": "https://github.com/koko2376/zenshi-plugins",
+      "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
       "verifiedSignature": true,
       "capabilities": ["workers.deploy", "d1.query"]
     },
@@ -98,7 +98,7 @@
       "shelf": "research-browser",
       "hasAuxPanel": true,
       "author": "Partners",
-      "repository": "https://github.com/koko2376/zenshi-plugins",
+      "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
       "verifiedSignature": true,
       "capabilities": ["web.semantic", "web.contents"]
     },
@@ -112,7 +112,7 @@
       "shelf": "research-browser",
       "hasAuxPanel": true,
       "author": "Zenshi Official",
-      "repository": "https://github.com/koko2376/zenshi-plugins",
+      "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
       "verifiedSignature": true,
       "capabilities": ["diagram.mermaid"]
     },
@@ -125,7 +125,7 @@
       "category": "plugin",
       "shelf": "productivity",
       "author": "Partners",
-      "repository": "https://github.com/koko2376/zenshi-plugins",
+      "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
       "verifiedSignature": true,
       "capabilities": ["issues.read", "issues.write"]
     },
@@ -138,7 +138,7 @@
       "category": "plugin",
       "shelf": "productivity",
       "author": "Partners",
-      "repository": "https://github.com/koko2376/zenshi-plugins",
+      "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
       "verifiedSignature": true,
       "capabilities": ["vault.markdown", "vault.canvas"]
     }
