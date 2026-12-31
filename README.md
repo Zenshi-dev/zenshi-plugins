@@ -1,13 +1,13 @@
 # zenshi-plugins
 
-Community plugin, skill, agent, and MCP registry index for [Zenshi](https://github.com/koko2376/zenshi).
+Community plugin, skill, agent, and MCP registry index for [Zenshi](https://github.com/Zenshi-dev/zenshi).
 
 ## Registry Index URL
 
 Zenshi Desktop syncs marketplace metadata directly from:
 
 ```text
-https://raw.githubusercontent.com/koko2376/zenshi-plugins/main/index.json
+https://raw.githubusercontent.com/Zenshi-dev/zenshi-plugins/main/index.json
 ```
 
 ## Layout
