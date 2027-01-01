@@ -1,0 +1,45 @@
+name: Build Tagged Community Catalog
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/build-tagged.mjs"
+      - ".github/workflows/tagged.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build-tagged:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generate tagged.json
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          ZENSHI_TAGGED_OUT: /tmp/tagged-out/tagged.json
+        run: node scripts/build-tagged.mjs
+
+      - name: Publish tagged.json to dist branch
+        run: |
+          if [ ! -s /tmp/tagged-out/tagged.json ]; then
+            echo "tagged.json missing or empty"
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan dist-publish
+          git rm -rf . >/dev/null 2>&1 || true
+          cp /tmp/tagged-out/tagged.json tagged.json
+          git add tagged.json
+          git commit -m "chore: refresh tagged community catalog"
+          git push --force origin HEAD:dist
