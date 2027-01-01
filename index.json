@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "Zenshi Community Plugin Registry",
-  "updatedAt": "2027-01-01T12:51:59Z",
+  "updatedAt": "2027-01-01T16:25:16Z",
   "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
   "plugins": [
     {
@@ -189,6 +189,22 @@
         "spec": "l0yce/zenshi-prompt-enhancer"
       },
       "verifiedSignature": true
+    },
+    {
+      "id": "zenshi-request-toasts",
+      "name": "请求滚动提示",
+      "version": "0.1.1",
+      "description": "Show the model, provider, duration, token usage and outcome of each request in Zenshi Desktop. Requires the embedded runtime.",
+      "descriptionZh": "在 Zenshi 桌面版右下角显示每次模型请求的模型、供应商、耗时、Token 用量和成败。支持调整位置、条数和停留时间，需使用内置嵌入式运行时。",
+      "category": "plugin",
+      "shelf": "productivity",
+      "author": "l0yce",
+      "repository": "https://github.com/l0yce/zenshi-request-toasts",
+      "homepage": "https://github.com/l0yce/zenshi-request-toasts#readme",
+      "installSpec": {
+        "sourceKind": "github",
+        "spec": "l0yce/zenshi-request-toasts"
+      }
     }
   ]
 }
