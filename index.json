@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "Zenshi Community Plugin Registry",
-  "updatedAt": "2027-01-01T10:59:40Z",
+  "updatedAt": "2027-01-01T12:51:59Z",
   "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
   "plugins": [
     {
@@ -17,7 +17,11 @@
       "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
       "homepage": "https://github.com/Zenshi-dev/zenshi-plugins#featured",
       "verifiedSignature": true,
-      "capabilities": ["github.pulls", "github.actions", "mcp.http"]
+      "capabilities": [
+        "github.pulls",
+        "github.actions",
+        "mcp.http"
+      ]
     },
     {
       "id": "zenshi.registry.chrome-devtools",
@@ -32,7 +36,11 @@
       "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
       "homepage": "https://github.com/Zenshi-dev/zenshi-plugins#featured",
       "verifiedSignature": true,
-      "capabilities": ["cdp.dom", "cdp.network", "cdp.performance"]
+      "capabilities": [
+        "cdp.dom",
+        "cdp.network",
+        "cdp.performance"
+      ]
     },
     {
       "id": "zenshi.registry.context7-docs",
@@ -46,7 +54,10 @@
       "author": "Partners",
       "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
       "verifiedSignature": true,
-      "capabilities": ["docs.search", "mcp.http"]
+      "capabilities": [
+        "docs.search",
+        "mcp.http"
+      ]
     },
     {
       "id": "zenshi.registry.postgres-inspector",
@@ -60,7 +71,10 @@
       "author": "Zenshi",
       "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
       "verifiedSignature": true,
-      "capabilities": ["sql.schema", "sql.explain"]
+      "capabilities": [
+        "sql.schema",
+        "sql.explain"
+      ]
     },
     {
       "id": "zenshi.registry.supabase",
@@ -73,7 +87,10 @@
       "author": "Partners",
       "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
       "verifiedSignature": true,
-      "capabilities": ["db.migrations", "edge.functions"]
+      "capabilities": [
+        "db.migrations",
+        "edge.functions"
+      ]
     },
     {
       "id": "zenshi.registry.cloudflare-workers",
@@ -86,7 +103,10 @@
       "author": "Partners",
       "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
       "verifiedSignature": true,
-      "capabilities": ["workers.deploy", "d1.query"]
+      "capabilities": [
+        "workers.deploy",
+        "d1.query"
+      ]
     },
     {
       "id": "zenshi.registry.exa-research",
@@ -100,7 +120,10 @@
       "author": "Partners",
       "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
       "verifiedSignature": true,
-      "capabilities": ["web.semantic", "web.contents"]
+      "capabilities": [
+        "web.semantic",
+        "web.contents"
+      ]
     },
     {
       "id": "zenshi.registry.architecture-diagram",
@@ -114,7 +137,9 @@
       "author": "Zenshi Official",
       "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
       "verifiedSignature": true,
-      "capabilities": ["diagram.mermaid"]
+      "capabilities": [
+        "diagram.mermaid"
+      ]
     },
     {
       "id": "zenshi.registry.linear-tracker",
@@ -127,7 +152,10 @@
       "author": "Partners",
       "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
       "verifiedSignature": true,
-      "capabilities": ["issues.read", "issues.write"]
+      "capabilities": [
+        "issues.read",
+        "issues.write"
+      ]
     },
     {
       "id": "zenshi.registry.obsidian-vault",
@@ -140,7 +168,10 @@
       "author": "Partners",
       "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
       "verifiedSignature": true,
-      "capabilities": ["vault.markdown", "vault.canvas"]
+      "capabilities": [
+        "vault.markdown",
+        "vault.canvas"
+      ]
     },
     {
       "id": "zenshi-prompt-enhancer",
@@ -156,7 +187,8 @@
       "installSpec": {
         "sourceKind": "github",
         "spec": "l0yce/zenshi-prompt-enhancer"
-      }
+      },
+      "verifiedSignature": true
     }
   ]
 }
