@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "Zenshi Community Plugin Registry",
-  "updatedAt": "2026-12-31T03:05:00Z",
+  "updatedAt": "2027-01-01T10:59:40Z",
   "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
   "plugins": [
     {
@@ -141,6 +141,22 @@
       "repository": "https://github.com/Zenshi-dev/zenshi-plugins",
       "verifiedSignature": true,
       "capabilities": ["vault.markdown", "vault.canvas"]
+    },
+    {
+      "id": "zenshi-prompt-enhancer",
+      "name": "提示词增强",
+      "version": "0.1.0",
+      "description": "Rewrite selected text or a full draft without sending it. Choose a model and optionally include up to four recent turns.",
+      "descriptionZh": "一键增强选区或整份草稿，可选择增强模型、附带最近 1～4 轮问答。结果可检查，不自动发送。",
+      "category": "plugin",
+      "shelf": "productivity",
+      "author": "l0yce",
+      "repository": "https://github.com/l0yce/zenshi-prompt-enhancer",
+      "homepage": "https://github.com/l0yce/zenshi-prompt-enhancer/releases/tag/v0.1.0",
+      "installSpec": {
+        "sourceKind": "github",
+        "spec": "l0yce/zenshi-prompt-enhancer"
+      }
     }
   ]
 }
