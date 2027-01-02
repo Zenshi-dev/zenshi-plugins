@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "generated": "2027-01-02T15:43:22.924Z",
+  "topic": "zenshi-plugin",
+  "plugins": [
+    {
+      "id": "gh-topic.l0yce.zenshi-request-toasts",
+      "name": "zenshi-request-toasts",
+      "version": "0.0.0",
+      "description": "Zenshi 请求滚动提示 · 在桌面版右下角显示每次模型请求的模型、耗时、供应商、Token 用量和成败，支持自定义位置和停留时间。",
+      "category": "plugin",
+      "author": "l0yce",
+      "repository": "https://github.com/l0yce/zenshi-request-toasts",
+      "homepage": "https://github.com/l0yce/zenshi-request-toasts",
+      "iconUrl": "https://avatars.githubusercontent.com/u/245663679?v=4",
+      "stars": 0,
+      "likes": 0,
+      "capabilities": [
+        "zenshi-plugin"
+      ],
+      "installSpec": {
+        "sourceKind": "github",
+        "spec": "l0yce/zenshi-request-toasts"
+      }
+    },
+    {
+      "id": "gh-topic.l0yce.zenshi-prompt-enhancer",
+      "name": "zenshi-prompt-enhancer",
+      "version": "0.0.0",
+      "description": "Zenshi 提示词增强插件。一键增强选区或整份草稿，可选择增强模型、附带最近 1～4 轮问答。结果可检查，不自动发送。",
+      "category": "plugin",
+      "author": "l0yce",
+      "repository": "https://github.com/l0yce/zenshi-prompt-enhancer",
+      "homepage": "https://github.com/l0yce/zenshi-prompt-enhancer",
+      "iconUrl": "https://avatars.githubusercontent.com/u/245663679?v=4",
+      "stars": 0,
+      "likes": 0,
+      "capabilities": [
+        "zenshi-plugin"
+      ],
+      "installSpec": {
+        "sourceKind": "github",
+        "spec": "l0yce/zenshi-prompt-enhancer"
+      }
+    }
+  ]
+}
